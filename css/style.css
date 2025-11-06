@@ -1,0 +1,35 @@
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: white;
+}
+body.light-mode {
+  background-color: #f8f9fa;
+  color: black;
+}
+
+.animal-card {
+  background: transparent;
+  border: none;
+  text-align: center;
+}
+.animal-card .animal-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: auto;
+  display: block;
+}
+
+.nav-link.active {
+  background-color: #0d6efd !important;
+  color: white !important;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}

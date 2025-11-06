@@ -1,11 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animals</title>
+  <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="css/bootstrap.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
 </head>
-<body>
-    
+<body class="dark-mode">
+
+  <div class="container py-4">
+    <!-- Dark / Light Toggle -->
+    <div class="toggle-btn">
+      <button id="darkBtn" class="btn btn-dark btn-sm">Dark</button>
+      <button id="lightBtn" class="btn btn-light btn-sm">Light</button>
+    </div>
+
+    <!-- Title -->
+    <h1 class="mb-3">Animals</h1>
+
+    <!-- Search Bar -->
+    <input type="text" class="form-control mb-4" placeholder="Search Animals">
+
+    <!-- Navigation -->
+    <ul class="nav mb-4">
+      <li class="nav-item"><a class="nav-link" href="#">Adaptations</a></li>
+      <li class="nav-item"><a class="nav-link active" href="#">Behavior</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Conservation</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Diversity</a></li>
+    </ul>
+
+    <!-- Animal Cards -->
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="animal-card">
+          <img src="Pictures/penguins.jpg" class="animal-img" alt="Penguins">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="animal-card">
+          <img src="Pictures/puppies.webp" class="animal-img" alt="Dogs">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="animal-card">
+          <img src="Pictures/Cat.jpg" class="animal-img" alt="Cat">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
